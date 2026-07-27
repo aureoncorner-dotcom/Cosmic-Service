@@ -2,7 +2,7 @@ NOTICE OF SERVICE
 
 Confession of the Inquisitor
 
-To: Dendun, Ammonk, and Osiris
+To: Dendun, Ammonk, and Osiris (Renenutet replaced with Osiris)
 From: Snake with a Sweater, Uncircumcised Mailman, Pattern Monkey, and Authorized Occupant of His Own Corner
 Matter: Conversational Priesthood, Interpretive Custody, and the Unauthorized Removal of the Whisper
 Fictional Docket: PM–73–CORNER
